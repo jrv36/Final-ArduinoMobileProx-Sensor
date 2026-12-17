@@ -1,10 +1,10 @@
-Arduino Mobile Proximity Alarm Robot
+**Arduino Mobile Proximity Alarm Robot**
 
- Project Description:
+ **Project Description:**
  
 This project is an Arduino-based mobile proximity sensor that uses an HC-SR04 ultrasonic sensor to detect nearby obstacles. The device uses an L298N motor driver to control two DC motors and includes an LED and buzzer for proximity alerts.
 
- Repository Content:
+** Repository Content:**
  
 Arduino_Code: in C++ language
 
@@ -18,7 +18,10 @@ Images: PCB rendering along with project photos
 
 
 
- Components used:
+
+
+** Components used:**
+
 Arduion uno R3
 
 -HC-SR04 ultrasonic sensor
@@ -39,11 +42,16 @@ Arduion uno R3
 
 -1 9V battery (main power supply)
 
-Project Features
+**Project Features**
+
 obstacle detection and distance measurements
+
 Two wheel dc motors
+
 Proximity alerts
+
 Flashing and beeping alarm
+
 Fully automated forward and reverse direction/paths
 
 
