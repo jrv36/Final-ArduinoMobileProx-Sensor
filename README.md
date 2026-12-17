@@ -6,9 +6,12 @@ This project is an Arduino-based mobile proximity sensor that uses an HC-SR04 ul
 
  Components used:
 Arduion uno R3
-HC-SR04 ultrasonic sensor
-L299N motor driver
-2 DC motors
+
+-HC-SR04 ultrasonic sensor
+
+-L299N motor driver
+
+-2 DC motors
 Red LED
 220 ohm resistor
 passive Buzzer
